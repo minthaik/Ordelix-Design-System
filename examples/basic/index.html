@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ordelix Design System Example</title>
+    <link rel="stylesheet" href="../../packages/css/src/ordelix.css">
+    <style>
+      body {
+        padding: 32px;
+      }
+
+      main {
+        width: min(920px, 100%);
+        margin: 0 auto;
+      }
+
+      section + section {
+        margin-top: 24px;
+      }
+    </style>
+  </head>
+  <body class="odx-surface">
+    <main class="odx-stack">
+      <section class="odx-card">
+        <div class="odx-card__body odx-stack">
+          <div>
+            <h1 class="odx-title">Design System Preview</h1>
+            <p class="odx-body">A neutral example showing tokens, buttons, fields, chips, alerts, and tables.</p>
+          </div>
+
+          <div class="odx-cluster">
+            <button class="odx-button odx-button--filled">Primary</button>
+            <button class="odx-button odx-button--tonal">Tonal</button>
+            <button class="odx-button odx-button--outlined">Outlined</button>
+            <button class="odx-button odx-button--text">Text</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="odx-card">
+        <div class="odx-card__body odx-stack">
+          <div>
+            <label class="odx-label" for="search">Search</label>
+            <input class="odx-field" id="search" placeholder="Search examples">
+          </div>
+
+          <div class="odx-cluster">
+            <span class="odx-chip odx-chip--selected">Selected</span>
+            <span class="odx-chip">Neutral</span>
+            <span class="odx-chip">Compact</span>
+          </div>
+
+          <div class="odx-alert odx-alert--success">This is a success alert.</div>
+          <div class="odx-alert odx-alert--warning">This is a warning alert.</div>
+          <div class="odx-alert odx-alert--error">This is an error alert.</div>
+        </div>
+      </section>
+
+      <section class="odx-card">
+        <div class="odx-card__body">
+          <table class="odx-table">
+            <thead>
+              <tr>
+                <th>Component</th>
+                <th>Status</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Buttons</td>
+                <td>Ready</td>
+                <td>Filled, tonal, outlined, and text variants.</td>
+              </tr>
+              <tr>
+                <td>Fields</td>
+                <td>Ready</td>
+                <td>Shared height, radius, and focus behavior.</td>
+              </tr>
+              <tr>
+                <td>Chips</td>
+                <td>Ready</td>
+                <td>Neutral and selected states.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+

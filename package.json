@@ -1,0 +1,28 @@
+{
+  "name": "@ordelix/design-system",
+  "version": "0.1.0",
+  "private": false,
+  "description": "Material 3-inspired design tokens and CSS primitives for production-grade interfaces.",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "tokens",
+    "packages",
+    "docs",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "TRADEMARKS.md"
+  ],
+  "scripts": {
+    "check": "node tools/check-design-system.mjs"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "css",
+    "accessibility",
+    "material-design"
+  ]
+}
+

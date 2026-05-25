@@ -1,0 +1,11 @@
+{
+  "name": "@ordelix/design-system-css",
+  "version": "0.1.0",
+  "description": "CSS tokens and primitives for Ordelix Design System.",
+  "license": "MIT",
+  "style": "src/ordelix.css",
+  "files": [
+    "src"
+  ]
+}
+
